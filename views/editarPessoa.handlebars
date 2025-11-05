@@ -1,0 +1,9 @@
+<h2>Editar Pessoa</h2>
+<form action="/pessoas/editar/{{pessoa.id}}" method="POST">
+  <label>Nome:</label>
+  <input type="text" name="nome" value="{{pessoa.nome}}" required><br>
+  <label>Idade:</label>
+  <input type="number" name="idade" value="{{pessoa.idade}}" required><br>
+  <button type="submit">Salvar Alterações</button>
+</form>
+<a href="/pessoas">Voltar</a>

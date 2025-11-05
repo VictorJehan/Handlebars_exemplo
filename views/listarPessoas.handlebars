@@ -1,0 +1,18 @@
+<h2>Lista de Pessoas</h2>
+<a href="/">Voltar</a> | <a href="/pessoas/cadastrar">Cadastrar Nova Pessoa</a>
+<hr>
+
+{{#if pessoas.length}}
+  <ul>
+    {{#each pessoas}}
+      <li>
+        <strong>{{nome}}</strong> - {{idade}} anos
+        [ <a href="/pessoas/{{id}}">Detalhar</a> |
+          <a href="/pessoas/editar/{{id}}">Editar</a> |
+          <a href="/pessoas/excluir/{{id}}">Excluir</a> ]
+      </li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p>Nenhuma pessoa cadastrada.</p>
+{{/if}}
